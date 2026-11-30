@@ -20,6 +20,16 @@ Finnish and English.
 | LVI | putkikoot, vesi ja viemäri, painehäviöt, lämmitys, ilmanvaihto |
 | Sähkötekniikka | johtimien mitoitus, jännitteenalenema, suojaus, piirrosmerkit, asennuskorkeudet |
 | Elektroniikka | värikoodit, E-sarjat, perustoimintapiirit, suodattimet, desibelit |
+| Hydrauliikka ja pneumatiikka | sylinterit, putkien painehäviöt, pumput, paineakut, ilmankulutus |
+| Automaatio ja mittaus | 4–20 mA, Pt100/NTC, pulssivirtaus, mittausepävarmuus (GUM) |
+| Akustiikka | huonemoodit, RT60, äänitaso etäisyydellä, dB-summa, kaiutinkaapeli |
+| Radioamatööri | antennin pituus, linkkibudjetti, Fresnel-alue, kaapelihäviö |
+| 3D-tulostus | filamentin pituus/massa, kutistuma, tulostusajan arvio |
+| Ajoneuvot ja pyörät | rengasmerkinnät, välitys ja nopeus, ketjun pituus |
+| Veneily | ankkuri ja ketju (ohjeellinen), polttoaine ja toimintamatka |
+| Puutarha ja metsä | runkotilavuus, kompostin C/N, kastelutarve, istutustiheys |
+| Elintarvikkeet | leivonnan nestepitoisuus ja suola, oluen ABV (OG/FG) |
+| Vertaa | 2–4 vaihtoehtoa rinnakkain, paras ensin ja erot %:ina |
 
 Content is written for this project from standards, regulations and
 textbook formulas; see `CONTENT.md` for the rules and how to add content.

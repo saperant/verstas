@@ -412,7 +412,10 @@ const hardnessCalc: CalcEntry = {
       warnings: [L('Likimääräinen muunnos seostamattomille ja niukkaseosteisille teräksille (ISO 18265). Ei päde ruostumattomille, kylmämuokatuille tai pintakarkaistuille teräksille.', 'Approximate conversion for non-alloy and low-alloy steels (ISO 18265). Not valid for stainless, cold-worked or case-hardened steels.')],
     };
   },
-  info: [{ type: 'paragraph', text: L('Arvot interpoloidaan lineaarisesti kovuusmuunnostaulukosta. HB on määritelty HV 650:een (HBW-kuulalla) ja HRC noin HV 240:stä ylöspäin; Rm-vastaavuus on annettu HV 650:een asti.', 'The values are interpolated linearly from the hardness conversion table. HB is defined up to HV 650 (with the HBW ball) and HRC from about HV 240 up; the Rm equivalent is given up to HV 650.') }],
+  info: [
+    { type: 'formula', formula: L('Rm ≈ 3,45 · HB (MPa)', 'Rm ≈ 3.45 · HB (MPa)'), where: [['Rm', L('murtolujuus', 'tensile strength')], ['HB', L('Brinell-kovuus', 'Brinell hardness')]], caption: L('Likimääräinen vastaavuus teräksille; tarkat arvot standardin taulukosta', 'Approximate equivalence for steels; exact values from the standard’s table') },
+    { type: 'paragraph', text: L('Arvot interpoloidaan lineaarisesti kovuusmuunnostaulukosta. HB on määritelty HV 650:een (HBW-kuulalla) ja HRC noin HV 240:stä ylöspäin; Rm-vastaavuus on annettu HV 650:een asti.', 'The values are interpolated linearly from the hardness conversion table. HB is defined up to HV 650 (with the HBW ball) and HRC from about HV 240 up; the Rm equivalent is given up to HV 650.') },
+  ],
   sources: ['ISO 18265 Metallic materials – Conversion of hardness values'],
   related: ['kovuusmuunnos', 'nuorrutusterakset'],
 };

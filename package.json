@@ -1,7 +1,7 @@
 {
   "name": "verstas",
   "version": "0.3.0",
-  "description": "Verstas: offline engineering calculators and handbook (PWA) – maths, physics, chemistry, materials, mechanics, machine elements, machining, welding, construction, HVAC, electrical, electronics. Includes the woodcalc cutting optimizer.",
+  "description": "Verstas: offline engineering calculators and handbook (PWA) – maths, physics, chemistry, materials, mechanics, machine elements, machining, welding, construction, HVAC, electrical, electronics, hydraulics/pneumatics, automation, acoustics, ham radio, 3D printing, vehicles, boating, garden/forestry, food, and a comparison tool. Includes the woodcalc cutting optimizer.",
   "scripts": {
     "dev": "vite",
     "build": "tsc -p . && vite build",

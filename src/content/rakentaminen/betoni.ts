@@ -88,6 +88,7 @@ const mix: CalcEntry = {
   title: L('Kuivabetoni ja työmaasekoitus', 'Bagged and site-mixed concrete'),
   summary: L('Säkkien määrä tilavuudesta ja suuntaa-antavat sekoitussuhteet', 'Bags needed for a volume and indicative mix proportions'),
   keywords: ['kuivabetoni', 'säkkibetoni', 'säkki', 'sementti', 'hiekka', 'sora', 'sekoitussuhde', 'laasti', 'bagged concrete', 'premix', 'mix ratio', 'cement sand gravel'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   inputs: [
     { id: 'volume', label: L('Tarvittava tilavuus', 'Volume needed'), type: 'number', unit: 'm³', default: 0.1, min: 0 },
     { id: 'bag', label: L('Säkin koko', 'Bag size'), type: 'number', unit: 'kg', default: 25, min: 0.1 },

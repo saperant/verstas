@@ -8,6 +8,7 @@ const constants: RefEntry = {
   title: L('Matemaattiset vakiot', 'Mathematical constants'),
   summary: L('π, e, √2, kultainen leikkaus, Eulerin vakio γ ja muita', 'π, e, √2, the golden ratio, Euler’s constant γ and others'),
   keywords: ['vakio', 'pii', 'π', 'Neperin luku', 'e', 'kultainen leikkaus', 'φ', 'Eulerin vakio', 'γ', 'constant', 'pi', 'golden ratio', 'Euler–Mascheroni', 'neliöjuuri', 'square root'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',
@@ -40,6 +41,7 @@ const greek: RefEntry = {
   title: L('Kreikkalaiset kirjaimet', 'Greek alphabet'),
   summary: L('Kirjainten nimet ja tyypillisiä käyttöjä tekniikassa', 'Letter names and typical uses in engineering'),
   keywords: ['kreikkalaiset kirjaimet', 'aakkoset', 'alfa', 'beeta', 'gamma', 'delta', 'sigma', 'omega', 'Greek alphabet', 'letters', 'symbols'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',

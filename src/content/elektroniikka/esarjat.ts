@@ -85,7 +85,10 @@ const nearestCalc: CalcEntry = {
     }
     return { outputs };
   },
-  info: [{ type: 'note', text: L('Sama toimii kondensaattoreille (yksikkö F) – rinnankytkentä summautuu silloin kuten vastusten sarjakytkentä.', 'The same works for capacitors (unit F) – their parallel connection then adds like resistors in series.') }],
+  info: [
+    { type: 'formula', formula: 'E n: x_k = 10^(k/n), k = 0 … n−1', where: [['x_k', L('sarjan k:s arvo (välillä 1…10)', 'k-th value of the series (within 1…10)')], ['n', L('sarjan jakajaluku (6, 12, 24, …)', 'series divisor (6, 12, 24, …)')]] },
+    { type: 'note', text: L('Sama toimii kondensaattoreille (yksikkö F) – rinnankytkentä summautuu silloin kuten vastusten sarjakytkentä.', 'The same works for capacitors (unit F) – their parallel connection then adds like resistors in series.') },
+  ],
   sources: ['IEC 60063:2015'],
   related: ['e-sarjat', 'sarja-rinnan', 'led-etuvastus'],
 };

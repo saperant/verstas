@@ -64,6 +64,7 @@ const series: RefEntry = {
   title: L('Summia ja sarjoja', 'Sums and series'),
   summary: L('Tunnettuja summakaavoja, suppenemistestit ja Fourier-sarja', 'Known sums, convergence tests and the Fourier series'),
   keywords: ['sarja', 'summa', 'suppeneminen', 'hajaantuminen', 'harmoninen sarja', 'Fourier', 'series', 'sum', 'convergence', 'divergence', 'harmonic series', 'summakaava', 'Σ'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'heading', text: L('Äärellisiä summia', 'Finite sums') },
     {

@@ -337,7 +337,10 @@ const identify: CalcEntry = {
       notes: [L('Ulkokierteen harjahalkaisija on tavallisesti 0,1…0,3 mm nimellistä pienempi. Erota 55° ja 60° kierteet kierrekammalla tai profiilia vertaamalla.', 'The crest diameter of an external thread is usually 0.1…0.3 mm under nominal. Tell 55° from 60° threads with a thread gauge or by comparing profiles.')],
     };
   },
-  info: [{ type: 'paragraph', text: L('Mittaa halkaisija työntömitalla harjojen yli ja nousu kierrekammalla tai mittaamalla usean kierteen matka (esim. 10 nousua) ja jakamalla.', 'Measure the diameter across the crests with calipers and the pitch with a thread gauge, or measure over several threads (e.g. 10 pitches) and divide.') }],
+  info: [
+    { type: 'formula', formula: L('P = 25,4 mm / TPI', 'P = 25.4 mm / TPI'), where: [['P', L('kierteen nousu', 'thread pitch')], ['TPI', L('kierteitä tuumalla (threads per inch)', 'threads per inch')]] },
+    { type: 'paragraph', text: L('Mittaa halkaisija työntömitalla harjojen yli ja nousu kierrekammalla tai mittaamalla usean kierteen matka (esim. 10 nousua) ja jakamalla.', 'Measure the diameter across the crests with calipers and the pitch with a thread gauge, or measure over several threads (e.g. 10 pitches) and divide.') },
+  ],
   sources: [L('ISO 261, ASME B1.1, ISO 228-1, BS 84, ISO 2904', 'ISO 261, ASME B1.1, ISO 228-1, BS 84, ISO 2904')],
   related: ['metrinen-kierre', 'unc-unf', 'putkikierteet', 'bsw', 'trapetsikierre'],
 };

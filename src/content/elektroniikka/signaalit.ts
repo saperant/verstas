@@ -171,6 +171,7 @@ const rms: CalcEntry = {
     };
   },
   info: [
+    { type: 'formula', formula: L('U_rms = U_p / √2 (sini)', 'U_rms = U_p / √2 (sine)'), where: [['U_rms', L('tehollisarvo', 'RMS value')], ['U_p', L('huippuarvo', 'peak value')]] },
     {
       type: 'table',
       head: [L('Aaltomuoto', 'Waveform'), L('Tehollisarvo', 'RMS'), L('Tasasuunnattu keskiarvo', 'Rectified average'), L('Huippukerroin', 'Crest factor')],

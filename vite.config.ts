@@ -12,7 +12,7 @@ export default defineConfig({
         name: 'Verstas – tekniikan laskurit ja taulukot',
         short_name: 'Verstas',
         description:
-          'Tekniikan laskurit ja taulukkokirja: matematiikka, fysiikka, kemia, materiaalit, koneenosat, koneistus, hitsaus, rakentaminen, LVI, sähkö ja elektroniikka. Toimii offline.',
+          'Tekniikan laskurit ja taulukkokirja: matematiikka, fysiikka, kemia, materiaalit, koneenosat, koneistus, hitsaus, rakentaminen, LVI, sähkö, elektroniikka, hydrauliikka, automaatio, akustiikka, radio, 3D-tulostus, ajoneuvot, veneily, puutarha, elintarvikkeet ja vertailutyökalu. Toimii offline.',
         lang: 'fi',
         start_url: './',
         scope: './',

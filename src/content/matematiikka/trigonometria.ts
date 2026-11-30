@@ -321,6 +321,7 @@ const exact: RefEntry = {
   title: L('Trigonometristen funktioiden tarkat arvot', 'Exact values of trigonometric functions'),
   summary: L('sin, cos ja tan kulmille 0°, 30°, 45°, 60°, 90° …', 'sin, cos and tan for 0°, 30°, 45°, 60°, 90° …'),
   keywords: ['tarkat arvot', 'muistikolmio', 'exact values', 'special angles', '30', '45', '60', 'sin', 'cos', 'tan'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',

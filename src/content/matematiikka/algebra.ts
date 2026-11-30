@@ -77,6 +77,7 @@ const identities: RefEntry = {
   title: L('Muistikaavat ja tekijöihinjako', 'Special products and factoring'),
   summary: L('Binomin neliö ja kuutio, summan ja erotuksen tulo, tekijöihinjako', 'Square and cube of a binomial, difference of squares, factoring'),
   keywords: ['binomin neliö', 'neliöiden erotus', 'kuutioiden summa', 'tekijöihin jako', 'special products', 'factorization', 'difference of squares', 'polynomi', 'polynomial', 'jakokulma', 'polynomial division'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'heading', text: L('Muistikaavat', 'Special products') },
     {

@@ -12,6 +12,16 @@ import { domain as rakentaminen } from './rakentaminen';
 import { domain as lvi } from './lvi';
 import { domain as sahko } from './sahko';
 import { domain as elektroniikka } from './elektroniikka';
+import { domain as hydrauliikka } from './hydrauliikka';
+import { domain as automaatio } from './automaatio';
+import { domain as akustiikka } from './akustiikka';
+import { domain as radio } from './radio';
+import { domain as tulostus3d } from './tulostus3d';
+import { domain as ajoneuvot } from './ajoneuvot';
+import { domain as veneily } from './veneily';
+import { domain as puutarha } from './puutarha';
+import { domain as elintarvike } from './elintarvike';
+import { domain as vertaa } from './vertaa';
 
 export const DOMAINS: Domain[] = [
   matematiikka,
@@ -26,4 +36,14 @@ export const DOMAINS: Domain[] = [
   lvi,
   sahko,
   elektroniikka,
+  hydrauliikka,
+  automaatio,
+  akustiikka,
+  radio,
+  tulostus3d,
+  ajoneuvot,
+  veneily,
+  puutarha,
+  elintarvike,
+  vertaa,
 ];

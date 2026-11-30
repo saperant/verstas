@@ -10,6 +10,7 @@ const tiles: CalcEntry = {
   title: L('Laatat, saumalaasti ja kiinnityslaasti', 'Tiles, grout and adhesive'),
   summary: L('Laattojen ja laatikoiden määrä, saumalaastin ja laastin menekki', 'Number of tiles and boxes, grout and adhesive quantities'),
   keywords: ['laatta', 'laatoitus', 'klinkkeri', 'saumalaasti', 'saumaus', 'kiinnityslaasti', 'laattalaasti', 'hammaslasta', 'tile', 'tiling', 'grout', 'adhesive', 'notched trowel', 'boxes'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   inputs: [
     { id: 'area', label: L('Pinta-ala', 'Area'), type: 'number', unit: 'm²', default: 10, min: 0 },
     { id: 'tl', label: L('Laatan pituus', 'Tile length'), type: 'number', unit: 'mm', default: 300, min: 1 },

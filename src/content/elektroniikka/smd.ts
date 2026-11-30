@@ -49,6 +49,7 @@ const smdResistor: CalcEntry = {
     };
   },
   info: [
+    { type: 'formula', formula: L('R = (d₁ d₂) · 10^d₃, esim. 472 → 47 · 10² Ω', 'R = (d₁ d₂) · 10^d₃, e.g. 472 → 47 · 10² Ω'), where: [['d₁ d₂ d₃', L('koodin numerot', 'the code’s digits')]] },
     {
       type: 'table',
       caption: L('Esimerkkejä', 'Examples'),

@@ -248,7 +248,10 @@ const plane: CalcEntry = {
     }
     return { outputs, blocks: [figure(shape), ...formulaBlocks(shape)] };
   },
-  info: [{ type: 'note', text: L('Ellipsin kehälle ei ole alkeisfunktioilla lausuttavaa kaavaa; Ramanujanin toinen likiarvo on tarkka noin 10⁻⁵ suhteelliseen virheeseen saakka myös hyvin litteillä ellipseillä.', 'The circumference of an ellipse has no closed form in elementary functions; Ramanujan’s second approximation is accurate to about 10⁻⁵ relative error even for very flat ellipses.') }],
+  info: [
+    { type: 'formula', formula: 'A = a · b,  P = 2(a + b)\nA = π · r²,  P = 2πr\nA = ½ · a · h_a', where: [['A', L('pinta-ala', 'area')], ['P', L('piiri', 'perimeter')], ['a, b', L('sivut', 'sides')], ['r', L('säde', 'radius')], ['h_a', L('korkeus sivulle a', 'height to side a')]] },
+    { type: 'note', text: L('Ellipsin kehälle ei ole alkeisfunktioilla lausuttavaa kaavaa; Ramanujanin toinen likiarvo on tarkka noin 10⁻⁵ suhteelliseen virheeseen saakka myös hyvin litteillä ellipseillä.', 'The circumference of an ellipse has no closed form in elementary functions; Ramanujan’s second approximation is accurate to about 10⁻⁵ relative error even for very flat ellipses.') },
+  ],
   related: ['tasokuvioiden-kaavat', 'kappaleet', 'kolmion-ratkaisu'],
 };
 
@@ -492,6 +495,7 @@ const solids: CalcEntry = {
     if (shape.id === 'ellipsoid') notes.push(L('Ellipsoidin pinta-ala on Thomsenin likiarvo (virhe enintään noin 1 %).', 'The surface area of the ellipsoid is Thomsen’s approximation (error at most about 1 %).'));
     return { outputs, blocks: [figure(shape), ...formulaBlocks(shape)], notes };
   },
+  info: [{ type: 'formula', formula: 'V = A_p · h\nV = ⅓ · A_p · h (kartio, pyramidi)', where: [['V', L('tilavuus', 'volume')], ['A_p', L('pohjan pinta-ala', 'base area')], ['h', L('korkeus', 'height')]] }],
   related: ['kappaleiden-kaavat', 'tasokuviot'],
 };
 
@@ -514,6 +518,7 @@ const solidRef: RefEntry = {
   title: L('Kappaleiden kaavat', 'Formulas for solids'),
   summary: L('Tilavuudet ja pinta-alat kuvineen', 'Volumes and surface areas with figures'),
   keywords: ['tilavuus', 'pinta-ala', 'vaippa', 'volume', 'surface', 'Cavalieri', 'kaavat', 'formulas'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'paragraph', text: L('V = tilavuus, A = kokonaispinta-ala, Aₛ = vaipan (sivupinnan) ala, A_b = pohjan ala.', 'V = volume, A = total surface area, Aₛ = lateral area, A_b = base area.') },
     { type: 'formula', formula: 'V = A_b · h', caption: L('Lieriöt ja särmiöt (myös vinot)', 'Prisms and cylinders (also oblique)') },

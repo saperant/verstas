@@ -166,6 +166,7 @@ const lookup: CalcEntry = {
       notes: [L('”–”: arvoa ei ole tai se ei ole vakiintunut.', '“–”: no value or no well-established value.')],
     };
   },
+  info: [{ type: 'formula', formula: 'A = Z + N', where: [['A', L('massaluku', 'mass number')], ['Z', L('järjestysluku = protonien määrä', 'atomic number = number of protons')], ['N', L('neutronien määrä', 'number of neutrons')]] }],
   sources: SOURCES,
   related: ['alkuaineet', 'jaksollinen-jarjestelma', 'moolimassa'],
 };

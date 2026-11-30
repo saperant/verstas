@@ -60,6 +60,7 @@ const slopes: RefEntry = {
   title: L('Kaltevuuksien vastaavuus', 'Slope equivalents'),
   summary: L('Asteet, prosentit ja suhteet rinnakkain', 'Degrees, percent and ratios side by side'),
   keywords: ['kaltevuus', 'kattokaltevuus', 'slope', 'pitch'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',
@@ -110,6 +111,7 @@ const waste: RefEntry = {
   title: L('Hukkaprosentit', 'Waste allowances'),
   summary: L('Tyypilliset hukkavaraukset materiaalimäärien laskentaan', 'Typical waste allowances for quantity takeoff'),
   keywords: ['hukka', 'hukkaprosentti', 'menekki', 'määrälaskenta', 'waste', 'waste factor', 'allowance', 'takeoff'],
+  sources: [L('Tyypilliset hukkaprosentit rakennuskäytännöstä; tarkista aina materiaalin valmistajan ohjeista', 'Typical waste factors from construction practice; always check the manufacturer\u2019s instructions')],
   blocks: [
     {
       type: 'table',

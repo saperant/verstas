@@ -56,6 +56,7 @@ const baseConverter: CalcEntry = {
   title: L('Lukujärjestelmämuunnin', 'Number base converter'),
   summary: L('Binääri, oktaali, desimaali, heksadesimaali ja muut kantaluvut 2–36', 'Binary, octal, decimal, hexadecimal and other bases 2–36'),
   keywords: ['lukujärjestelmä', 'kantaluku', 'binääri', 'heksadesimaali', 'heksa', 'oktaali', 'desimaali', 'bitti', 'tavu', 'kahden komplementti', 'base', 'radix', 'binary', 'hex', 'hexadecimal', 'octal', 'decimal', 'bits', 'two’s complement', 'muunnin', 'converter'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   inputs: [
     { id: 'value', label: L('Luku', 'Number'), type: 'text', default: '2024', wide: true, help: L('Kokonaisluku; etuliitteet 0x, 0b ja 0o tunnistetaan.', 'An integer; the prefixes 0x, 0b and 0o are recognized.') },
     { id: 'from', label: L('Kantaluku', 'Base'), type: 'select', choices: BASES },
@@ -136,6 +137,7 @@ const roman: CalcEntry = {
   title: L('Roomalaiset numerot', 'Roman numerals'),
   summary: L('Muunnos roomalaisten ja arabialaisten numeroiden välillä', 'Conversion between Roman and Arabic numerals'),
   keywords: ['roomalaiset numerot', 'roomalainen', 'roman numerals', 'MCMXC', 'vuosiluku', 'year'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   inputs: [{ id: 'value', label: L('Luku tai roomalainen numero', 'Number or Roman numeral'), type: 'text', default: '1987', help: L('Esim. 1987 tai MCMLXXXVII', 'E.g. 1987 or MCMLXXXVII') }],
   compute({ value }) {
     const s = String(value).trim();
@@ -147,6 +149,7 @@ const roman: CalcEntry = {
     return { outputs: [{ label: L('Arabialaisin numeroin', 'In Arabic numerals'), value: fromRoman(s), primary: true }] };
   },
   info: [
+    { type: 'formula', formula: 'I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000', caption: L('Perusmerkkien arvot', 'Values of the basic symbols') },
     { type: 'table', head: ['I', 'V', 'X', 'L', 'C', 'D', 'M'], rows: [[1, 5, 10, 50, 100, 500, 1000]] },
     { type: 'paragraph', text: L('Pienempi merkki suuremman edellä vähennetään: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900. Samaa merkkiä toistetaan enintään kolme kertaa.', 'A smaller symbol before a larger one is subtracted: IV = 4, IX = 9, XL = 40, XC = 90, CD = 400, CM = 900. A symbol repeats at most three times.') },
   ],
@@ -221,6 +224,7 @@ const primes: RefEntry = {
   title: L('Alkuluvut ja jaollisuus', 'Primes and divisibility'),
   summary: L('Alkuluvut alle 1000 ja jaollisuussäännöt', 'Primes below 1000 and divisibility rules'),
   keywords: ['alkuluku', 'alkuluvut', 'jaollisuus', 'jaollisuussääntö', 'primes', 'prime numbers', 'divisibility', 'Eratostheneen seula', 'sieve'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',

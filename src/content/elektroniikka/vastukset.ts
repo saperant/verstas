@@ -115,6 +115,7 @@ const encode: CalcEntry = {
     const warnings = !inSeries(E24) && !inSeries(E96) ? [L('Arvo ei ole E24- eikä E96-sarjan arvo.', 'The value is not in the E24 or E96 series.')] : [];
     return { outputs, blocks, warnings };
   },
+  info: [{ type: 'formula', formula: L('R = (b₁ · 10 + b₂) · 10^m', 'R = (b₁ · 10 + b₂) · 10^m'), where: [['b₁, b₂', L('kaksi ensimmäistä väriä numeroina', 'the first two bands as digits')], ['m', L('kerroinbandin numero', 'multiplier band digit')]] }],
   sources: ['IEC 60062:2016'],
   related: ['vastuksen-varikoodi', 'varikooditaulukko', 'lahin-standardiarvo'],
 };

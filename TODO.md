@@ -35,6 +35,12 @@ Tiedossa olevat puutteet ja jatkokehitys. Kaikessa: PWA- ja offline-toiminta
 - [ ] **Tulostus/vienti**: laskurin tuloksen tulostus tai PDF/teksti-vienti.
 - [ ] **Jaettavat linkit**: laskurin syötteet URL:iin, jotta laskun voi jakaa.
 - [ ] Haun parannus: synonyymit, kirjoitusvirheiden sieto, osumien korostus.
+- [ ] Testikattavuus: `tests/content.test.ts` vaatii nyt, että jokaisessa
+      taulukollisessa merkinnässä on lähdeviitteet (`sources`), jokaisessa
+      laskurissa kaava (`info`-lohko) ja että laskurien oletustulokset ovat
+      äärellisiä. Domain-testit (`tests/content-<domain>.test.ts`) tarkistavat
+      laskurit tunnetuilla arvoilla – uusia laskureita lisättäessä myös niille
+      kirjoitetaan tunnetut-arvot-testit.
 
 ## Sisältö: pois jätetyt (epävarmat) arvot
 
@@ -102,9 +108,17 @@ Tiedossa olevat puutteet ja jatkokehitys. Kaikessa: PWA- ja offline-toiminta
 
 ## Sisältö: laajennukset
 
-- [ ] Taulukkokirjan laajuisia aiheita, jotka puuttuvat: pneumatiikka ja
-      hydrauliikka, automaatio (anturit, 4–20 mA), tietoliikenne, akustiikka
-      rakennuksissa, palotekniikka, maa- ja pohjarakennus, mittaustekniikka
-      (epävarmuus), tekninen piirustus (toleranssimerkinnät ISO 1101, pinnanmerkinnät).
+- [x] Hydrauliikka ja pneumatiikka (sylinteri, putken painehäviö, pumppu,
+      paineakku, ilmankulutus) – oma aihealue `hydrauliikka`.
+- [x] Automaatio (4–20 mA, Pt100/NTC, pulssivirtaus) ja mittaustekniikka
+      (yhdistetty epävarmuus GUM) – oma aihealue `automaatio`.
+- [x] Akustiikka rakennuksissa (huonemoodit, RT60, äänitaso, kaiutinkaapeli) –
+      oma aihealue `akustiikka`.
+- [x] Harrastus/ammattialueita lisää: radioamatöörit, 3D-tulostus, ajoneuvot ja
+      pyörät, veneily, puutarha ja metsä, elintarvikkeet sekä yleinen
+      vaihtoehtojen vertailutyökalu (`vertaa`).
+- [ ] Taulukkokirjan laajuisia aiheita, jotka puuttuvat edelleen: tietoliikenne,
+      palotekniikka, maa- ja pohjarakennus, tekninen piirustus (toleranssimerkinnät
+      ISO 1101, pinnanmerkinnät).
 - [ ] Ristiinlinkitys aihealueiden välillä (esim. kemia/ideaalikaasu ↔
       fysiikka/ideaalikaasu, kemia/vakiot ↔ fysiikka/luonnonvakiot).

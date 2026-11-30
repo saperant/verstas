@@ -159,6 +159,7 @@ const normalTable: RefEntry = {
   title: L('Standardinormaalijakauman taulukko', 'Standard normal table'),
   summary: L('Φ(z) = P(Z ≤ z) ja kriittiset arvot', 'Φ(z) = P(Z ≤ z) and critical values'),
   keywords: ['normaalijakauma', 'Φ', 'z-taulukko', 'kertymäfunktio', 'kriittinen arvo', 'normal table', 'z table', 'critical value', 'cdf'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   blocks: [
     {
       type: 'table',
@@ -289,6 +290,7 @@ const combinatorics: CalcEntry = {
   title: L('Kombinatoriikka', 'Combinatorics'),
   summary: L('Kertoma, permutaatiot ja kombinaatiot, toistolla ja ilman', 'Factorial, permutations and combinations, with and without repetition'),
   keywords: ['kertoma', 'permutaatio', 'kombinaatio', 'variaatio', 'binomikerroin', 'nPr', 'nCr', 'n!', 'factorial', 'permutation', 'combination', 'choose', 'lotto', 'järjestys'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   inputs: [
     { id: 'n', label: 'n', type: 'number', default: 40, min: 0, max: 5000, integer: true, help: L('Alkioiden määrä', 'Number of items') },
     { id: 'k', label: 'k', type: 'number', default: 7, min: 0, max: 5000, integer: true, help: L('Valittavien määrä', 'Number chosen') },
@@ -306,6 +308,7 @@ const combinatorics: CalcEntry = {
     return { outputs };
   },
   info: [
+    { type: 'formula', formula: 'C(n, k) = n! / (k! (n − k)!)', where: [['C(n, k)', L('kombinaatioiden määrä (”n yli k”)', 'number of combinations (“n choose k”)')], ['n!', L('n-kertoma', 'n factorial')]] },
     {
       type: 'table',
       head: ['', L('Järjestys merkitsee', 'Order matters'), L('Järjestys ei merkitse', 'Order does not matter')],
@@ -333,6 +336,7 @@ const tTable: RefEntry = {
   summary: L('Studentin t-jakauman fraktiilit vapausasteittain', 'Quantiles of Student’s t distribution by degrees of freedom'),
   keywords: ['t-jakauma', 'Student', 't-testi', 'vapausaste', 'kriittinen arvo', 'fraktiili', 't distribution', 't-test', 'degrees of freedom', 'critical value', 'df'],
   // Computed on first view: the quantiles take some 100 ms.
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   get blocks(): Block[] {
     return (tBlocks ??= [
     {
@@ -357,6 +361,7 @@ const chiTable: RefEntry = {
   title: L('χ²-jakauman kriittiset arvot', 'Critical values of the χ² distribution'),
   summary: L('Khii toiseen -jakauman fraktiilit vapausasteittain', 'Quantiles of the chi-squared distribution by degrees of freedom'),
   keywords: ['khii', 'khii toiseen', 'χ²', 'chi-squared', 'chi square', 'riippumattomuustesti', 'yhteensopivuustesti', 'goodness of fit', 'varianssi', 'variance'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   get blocks(): Block[] {
     return (chiBlocks ??= [
     {
@@ -379,6 +384,7 @@ const confidence: CalcEntry = {
   title: L('Luottamusväli', 'Confidence interval'),
   summary: L('Keskiarvon (t tai z) ja osuuden luottamusväli', 'Confidence interval for a mean (t or z) and a proportion'),
   keywords: ['luottamusväli', 'virhemarginaali', 'otoskoko', 'keskiarvo', 'osuus', 'confidence interval', 'margin of error', 'sample size', 'proportion', 'mean', 't', 'z'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   inputs: [
     {
       id: 'mode',
@@ -441,6 +447,7 @@ const probability: RefEntry = {
   title: L('Todennäköisyyslaskennan kaavat', 'Probability formulas'),
   summary: L('Laskusäännöt, Bayesin kaava, odotusarvo ja varianssi, jakaumien yhteenveto', 'Rules, Bayes’ theorem, expectation and variance, summary of distributions'),
   keywords: ['todennäköisyys', 'ehdollinen todennäköisyys', 'Bayes', 'riippumattomuus', 'odotusarvo', 'varianssi', 'jakauma', 'probability', 'conditional', 'independence', 'expected value', 'variance', 'distribution', 'eksponenttijakauma', 'tasajakauma', 'geometrinen jakauma'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)'), L('NIST/SEMATECH e-Handbook of Statistical Methods (tilastotaulukot)', 'NIST/SEMATECH e-Handbook of Statistical Methods (statistical tables)')],
   blocks: [
     { type: 'heading', text: L('Laskusäännöt', 'Rules') },
     {

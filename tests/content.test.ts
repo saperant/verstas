@@ -1,6 +1,7 @@
 /**
  * Checks of all the content: unique ids, links that resolve, bilingual text,
- * and calculators that run on their default values.
+ * documentation (summary, keywords, sources for tables, formulas for
+ * calculators) and calculators that run on their default values.
  */
 import { describe, expect, it } from 'vitest';
 import { setLanguage } from '../src/core/i18n';
@@ -55,6 +56,30 @@ describe('content', () => {
     }
   });
 
+  it('has a summary and keywords on every entry', () => {
+    for (const { domain, entry } of allEntries()) {
+      expect(entry.summary && (typeof entry.summary === 'string' ? entry.summary : entry.summary.fi + entry.summary.en).trim(), `${domain.id}/${entry.id} summary`).not.toBe('');
+      expect((entry.keywords ?? []).length, `${domain.id}/${entry.id} keywords`).toBeGreaterThan(0);
+    }
+  });
+
+  it('cites sources on every entry that has a table', () => {
+    for (const { domain, entry } of allEntries()) {
+      const blocks: Block[] = entry.kind === 'ref' ? entry.blocks : entry.kind === 'calc' ? (entry.info ?? []) : [];
+      if (blocks.some((block) => block.type === 'table')) {
+        expect(entry.sources?.length, `${domain.id}/${entry.id} has a table but no sources`).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('shows the formulas of every calculator', () => {
+    for (const { domain, entry } of allEntries()) {
+      if (entry.kind !== 'calc') continue;
+      const formulas = (entry.info ?? []).filter((block) => block.type === 'formula');
+      expect(formulas.length, `${domain.id}/${entry.id} calculator has no formula in info`).toBeGreaterThan(0);
+    }
+  });
+
   it('has tables with rows no wider than the head', () => {
     for (const { domain, entry } of allEntries()) {
       const blocks: Block[] = entry.kind === 'ref' ? entry.blocks : entry.kind === 'calc' ? (entry.info ?? []) : [];
@@ -77,7 +102,7 @@ describe('content', () => {
         const evaluation = evaluate(entry, {});
         if (!evaluation.ok) continue; // required fields missing: nothing to run
         for (const output of evaluation.result.outputs) {
-          if (typeof output.value === 'number') expect(Number.isNaN(output.value), `${domain.id}/${entry.id} ${JSON.stringify(output.label)}`).toBe(false);
+          if (typeof output.value === 'number') expect(Number.isFinite(output.value), `${domain.id}/${entry.id} ${JSON.stringify(output.label)}`).toBe(true);
         }
       }
     });

@@ -11,6 +11,7 @@ const derivatives: RefEntry = {
   title: L('Derivaatat', 'Derivatives'),
   summary: L('Derivointisäännöt ja alkeisfunktioiden derivaatat', 'Rules of differentiation and derivatives of elementary functions'),
   keywords: ['derivaatta', 'derivointi', 'ketjusääntö', 'tulon derivaatta', 'osamäärän derivaatta', 'derivative', 'differentiation', 'chain rule', 'product rule', 'quotient rule', 'tangentti', 'tangent', 'ääriarvo', 'extremum'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'formula', formula: "f′(x) = lim_{h→0} (f(x + h) − f(x)) / h", caption: L('Määritelmä', 'Definition') },
     { type: 'heading', text: L('Säännöt', 'Rules') },
@@ -77,6 +78,7 @@ const integrals: RefEntry = {
   title: L('Integraalit', 'Integrals'),
   summary: L('Integroimissäännöt, perusintegraalit ja määrätyn integraalin sovelluksia', 'Integration rules, basic integrals and applications of the definite integral'),
   keywords: ['integraali', 'integrointi', 'integraalifunktio', 'osittaisintegrointi', 'sijoitus', 'määrätty integraali', 'integral', 'antiderivative', 'integration by parts', 'substitution', 'pinta-ala', 'pyörähdyskappale', 'solid of revolution'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'paragraph', text: L('Kaikkiin integraalifunktioihin lisätään vakio C.', 'Add a constant C to every antiderivative.') },
     { type: 'heading', text: L('Säännöt', 'Rules') },
@@ -152,6 +154,7 @@ const taylor: RefEntry = {
   title: L('Taylorin ja Maclaurinin sarjat', 'Taylor and Maclaurin series'),
   summary: L('Alkeisfunktioiden sarjakehitelmät ja suppenemisvälit', 'Series expansions of elementary functions and their intervals of convergence'),
   keywords: ['Taylor', 'Maclaurin', 'sarjakehitelmä', 'potenssisarja', 'linearisointi', 'approksimaatio', 'power series', 'expansion', 'approximation', 'linearization', 'binomisarja', 'binomial series'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'formula', formula: "f(x) = Σₙ₌₀^∞ f⁽ⁿ⁾(a) (x − a)ⁿ / n!", caption: L('Taylorin sarja pisteen a ympäristössä (a = 0: Maclaurinin sarja)', 'Taylor series about a (a = 0: Maclaurin series)') },
     { type: 'formula', formula: 'Rₙ(x) = f⁽ⁿ⁺¹⁾(ξ) (x − a)ⁿ⁺¹ / (n + 1)!', caption: L('Lagrangen jäännöstermi, ξ välillä ]a, x[', 'Lagrange remainder, ξ between a and x') },
@@ -266,6 +269,7 @@ const odes: RefEntry = {
   title: L('Differentiaaliyhtälöt', 'Differential equations'),
   summary: L('Separoituva ja lineaarinen 1. kertaluvun yhtälö, vakiokertoiminen 2. kertaluvun yhtälö', 'Separable and linear first-order equations, second-order equations with constant coefficients'),
   keywords: ['differentiaaliyhtälö', 'DY', 'separoituva', 'integroiva tekijä', 'karakteristinen yhtälö', 'värähtely', 'differential equation', 'ODE', 'separable', 'integrating factor', 'characteristic equation', 'oscillation', 'vaimennus', 'damping'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     { type: 'heading', text: L('Ensimmäinen kertaluku', 'First order') },
     { type: 'formula', formula: "y′ = f(x) g(y)  ⇒  ∫ dy / g(y) = ∫ f(x) dx", caption: L('Separoituva yhtälö', 'Separable equation') },

@@ -10,6 +10,7 @@ const elementary: RefEntry = {
   title: L('Alkeisfunktiot', 'Elementary functions'),
   summary: L('Määrittely- ja arvojoukot, nollakohdat ja ominaisuudet', 'Domains, ranges, zeros and properties'),
   keywords: ['funktio', 'määrittelyjoukko', 'arvojoukko', 'potenssifunktio', 'eksponenttifunktio', 'logaritmifunktio', 'trigonometriset funktiot', 'arkusfunktiot', 'domain', 'range', 'function', 'parillinen', 'pariton', 'even', 'odd', 'jaksollinen', 'periodic'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',
@@ -70,6 +71,7 @@ const hyperbolic: RefEntry = {
   title: L('Hyperboliset funktiot', 'Hyperbolic functions'),
   summary: L('sinh, cosh, tanh ja niiden käänteisfunktiot, kaavat ja derivaatat', 'sinh, cosh, tanh and their inverses, identities and derivatives'),
   keywords: ['sinh', 'cosh', 'tanh', 'arsinh', 'arcosh', 'artanh', 'hyperbolic', 'ketjukäyrä', 'catenary', 'area'],
+  sources: [L('Bronshtein & Semendjajev: Matematiikan käsikirja (kaavakokoelma)', 'Bronshtein & Semendjajev: Handbook of Mathematics (formula collection)')],
   blocks: [
     {
       type: 'table',
